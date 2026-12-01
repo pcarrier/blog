@@ -3,7 +3,7 @@ title: Blitception
 date: 2026-08-02
 ---
 
-I've been working on [blit](https://blit.sh), which streams terminals and graphical apps to your browser with very low latency. Naturally, I had to see how deep it goes.
+I've been working on blit, now refactored as [yas](https://yas.run), which streams terminals and graphical apps to your browser with very low latency. Naturally, I had to see how deep it goes.
 
 [![blit connected to a remote server, with two nested views of the same music video in the bottom panes](/assets/blit/rick.avif)](/assets/blit/rick.avif)
 
