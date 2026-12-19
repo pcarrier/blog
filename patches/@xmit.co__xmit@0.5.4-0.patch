@@ -1,0 +1,21 @@
+diff --git a/bin.js b/bin.js
+index 3e2c2c376d9b5358bb571281c98273b82ab078de..7e25f71b4e2698a04dda5ab083f1e41ac1242bd1 100644
+--- a/bin.js
++++ b/bin.js
+@@ -61,13 +61,7 @@ class Binary {
+     return axios({ ...fetchOptions, url: this.url, responseType: "stream" })
+-      .then((res) => {
+-        return new Promise((resolve, reject) => {
+-          const sink = res.data.pipe(
+-            tar.x({ strip: 1, C: this.installDirectory }),
+-          );
+-          sink.on("finish", () => resolve());
+-          sink.on("error", (err) => reject(err));
+-        });
+-      })
++      .then((res) =>
++        tar.extract({ input: res.data, strip: 1, cwd: this.installDirectory }),
++      )
+       .then(() => {
+         const extractedName = goos === "windows" ? `${this.name}.exe` : this.name;
+         const extractedPath = join(this.installDirectory, extractedName);

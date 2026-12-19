@@ -1,3 +1,10 @@
-onlyBuiltDependencies:
-  - '@xmit.co/xmit'
-  - sharp
+allowBuilds:
+  '@xmit.co/xmit': true
+  sharp: true
+minimumReleaseAgeExclude:
+  - '@xmit.co/xmit@0.5.4-0'
+# Drop the override and patch once xmit-npm ships tar 8 support.
+overrides:
+  '@xmit.co/xmit@0.5.4-0>tar': ^8.1.9
+patchedDependencies:
+  '@xmit.co/xmit@0.5.4-0': patches/@xmit.co__xmit@0.5.4-0.patch
