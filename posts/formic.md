@@ -74,9 +74,13 @@ Four more in [one commit](https://github.com/pcarrier/forms/commit/9050754).
   <a href="https://formic.id/picture#preset=saturn"><img src="/assets/formic/saturn.png" alt="Saturn and its rings"></a>
 </div>
 
-We now have [a program written in Form](https://formic.id/sources/src/picture/pack.stor) that expands the words in your program and checks the stack on both sides of each `if`. WebGL compiles [a little interpreter](https://formic.id/sources/src/picture/shader.ts) once and runs it with a stack of 16 floats per pixel. Drag a slider and we change the instructions it reads.
+We could. For HypnoToad, the GPU had to interpret the same 104 Form instructions for every pixel. At 3840 × 2160, that's 862,617,600 instructions per frame.
 
-There are 24 pictures to play with. Try the middle one in fullscreen.
+So we wrote [a compiler in Form](https://formic.id/sources/src/picture/pack.stor) that turns Form into GLSL. A Form `if` becomes a GLSL `if`. The compiler checks that both branches leave the same number of values on the stack, with the same types in the same order.
+
+Try [`x dup y`](https://formic.id/picture#code=x+dup+y). Red and green both get the horizontal coordinate. Blue gets the vertical one. Open *Inside the shader* → *Generated GLSL* to see what we hand to WebGL. There's `dup` again, this time spelled `s1 = s0;`.
+
+There are 24 pictures to play with. Try the middle one in fullscreen. Drag a slider and the picture changes without recompiling the shader. We pass the slider values as uniforms.
 
 [Form yourself](https://formic.id/yourself). Run a program, take its output as the next program, repeat. Here's a particularly unproductive use of this facility.
 
