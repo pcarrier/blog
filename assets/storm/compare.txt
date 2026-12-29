@@ -1,0 +1,26 @@
+Node v24.24.0 · ms/run · median of 12 alternating samples after 6 warmups
+Workload              before       after     speedup
+factorial             0.00185     0.00106       1.75×
+prng                  0.00381     0.00359       1.06×
+fibonacci            15.99807     9.16325       1.75×
+fizzbuzz              0.01412     0.01360       1.04×
+many sites            0.12746     0.11392       1.12×
+hot loop              0.40486     0.19087       2.12×
+colliding names       0.40440     0.19039       2.12×
+shadow / restore      0.87208     0.80883       1.08×
+wide scopes           0.51260     0.52129       0.98×
+JSON round trip       0.53037     0.58235       0.91×
+Life frame            3.83419     3.17332       1.21×
+Beats techno          2.74661     2.74359       1.00×
+Beats jam             2.33125     2.21546       1.05×
+Beats drone           2.31631     2.17242       1.07×
+Stork map 64          0.02147     0.02042       1.05×
+Stork map 256         0.08165     0.07863       1.04×
+Stork map 1024        0.31908     0.30539       1.04×
+Stork map 4096        1.27525     1.24172       1.03×
+vector fill           0.36941     0.16524       2.24×
+vector increment      0.51374     0.24684       2.08×
+vector history        1.49670     0.57856       2.59×
+map fill              0.39357     0.21999       1.79×
+map increment         0.54098     0.32577       1.66×
+map history           2.96266     1.84326       1.61×

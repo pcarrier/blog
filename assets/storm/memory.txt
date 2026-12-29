@@ -1,0 +1,12 @@
+d08fc95 · KiB of Wasm linear memory
+Workload            First   After 32   Live heap
+STORK               1024.00    1024.00      22.34
+Touch-tone          1024.00    4416.00      46.90
+Beats               1024.00    4672.00     141.20
+Life                2560.00    6272.00     616.91
+Compact STORM · KiB of Wasm linear memory
+Workload            First   After 32   Live heap
+STORK                128.00     128.00      20.43
+Touch-tone           576.00    1920.00      38.52
+Beats                384.00    1920.00     137.83
+Life                2112.00    4224.00     547.29
