@@ -122,7 +122,7 @@ The [first tenfold speedup](https://github.com/pcarrier/forms/commit/02c74cf) ca
 
 [Then the agents rewrote STORM](/posts/formic/) in WebAssembly's text format, WAT. By the time I asked for a race against JSS, it was down to 0.906 ms.
 
-I'd asked for [faster name lookup](https://github.com/pcarrier/forms/commit/d08fc95). Write `dup` a hundred times and all hundred instructions now point to one copy of the name. That's _interning_. STORM caches the current definition there too. I couldn't measure a consistent win on either benchmark.
+I'd implemented [faster name lookup](https://github.com/pcarrier/forms/commit/d08fc95). Write `dup` a hundred times and all hundred instructions now point to one copy of the name. That's _interning_. STORM caches the current definition there too. I couldn't measure a consistent win on either benchmark.
 
 Here's what STORM does 6,400 times per keypress. That's 800 samples for each of eight frequencies. I threw in a quieter 440 Hz tone for good measure.
 
