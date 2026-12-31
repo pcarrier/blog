@@ -1,6 +1,6 @@
 ---
 title: Press 5 for a faster VM
-date: 2027-12-30
+date: 2026-12-30
 prism: true
 css: |
   #phone:not([hidden]) {
